@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "sheetUpdateMinutes": 60,
+  "sheetUpdateMinutes": 5,
   "updateNowRestMinutes": 5,
   "backoffCapSeconds": 64,
   "rowsPerRequest": 100
